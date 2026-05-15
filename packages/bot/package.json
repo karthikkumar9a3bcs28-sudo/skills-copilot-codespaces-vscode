@@ -1,0 +1,17 @@
+{
+  "name": "@dapp/bot",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "start": "ts-node src/bot.ts",
+    "import-data": "ts-node src/import-historical-data.ts",
+    "train-model": "ts-node src/analysis.ts"
+  },
+  "dependencies": {
+    "ethers": "^6.9.0"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.1",
+    "typescript": "^5.6.0"
+  }
+}

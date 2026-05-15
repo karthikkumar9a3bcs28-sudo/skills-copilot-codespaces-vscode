@@ -1,0 +1,15 @@
+{
+  "private": true,
+  "name": "dapp-ai-trading-platform",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "bootstrap": "npm install",
+    "build:contracts": "npm --workspace @dapp/contracts run build",
+    "deploy": "npm run build:contracts && npm --workspace @dapp/contracts run deploy",
+    "start:app": "npm --workspace @dapp/app run start",
+    "start:bot": "npm --workspace @dapp/bot run start",
+    "test": "npm --workspace @dapp/contracts test"
+  }
+}

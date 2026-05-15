@@ -1,0 +1,18 @@
+{
+  "name": "@dapp/contracts",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "build": "npx hardhat compile",
+    "test": "npx hardhat test --no-compile",
+    "deploy": "npx hardhat run scripts/deploy.ts --network localhost"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.2",
+    "@openzeppelin/contracts": "^4.9.3",
+    "ethers": "^6.9.0",
+    "hardhat": "^2.18.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.6.0"
+  }
+}
